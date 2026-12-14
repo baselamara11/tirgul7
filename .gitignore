@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Flutter / Dart (notes_app has its own .gitignore too)
+.dart_tool/
+build/
+
+# Editors and tools
+.idea/
+.vscode/
+.github/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
